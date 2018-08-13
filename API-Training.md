@@ -9,7 +9,7 @@ Presenter: Brendan Bailey
 ### Tools
 Python 3.6, Jupyter Notebook
 
-### Materials
+### Resources
 * [Github File Location](https://github.com/CityOfLosAngeles/data-batcave-trainings/tree/master/api-training)
 * [Set Up Instructions](https://docs.google.com/document/d/1-u8nAgO90lUyYp9aUSPSGZCQTKAMpg7vgXNTi42_1Ic/edit?usp=sharing)
 * [Presentation Slides](https://docs.google.com/presentation/d/1bGoqGZ4L0g3qVh_OqopzUtTfMfpG-X5xtgoHH4qShQQ/edit?usp=sharing)
