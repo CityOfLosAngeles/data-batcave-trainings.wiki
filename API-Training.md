@@ -2,9 +2,13 @@ Date: 8/3/18
 
 Presenter: Brendan Bailey
 
-### Topics
-* Yelp API
-* Twitter API (optional)
+### Topics Covered
+* What is an API
+* Why are they useful
+* Why orgs provide them
+* How to work with them
+* Simple codealong using Yelp API
+* Optional Twitter codealong
 
 ### Tools
 Python 3.6, Jupyter Notebook
