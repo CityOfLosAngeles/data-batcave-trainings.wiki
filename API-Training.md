@@ -2,7 +2,7 @@ Date: 8/3/18
 
 Presenter: Brendan Bailey
 
-### Topic
+### Topics
 * Yelp API
 * Twitter API (optional)
 
